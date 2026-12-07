@@ -1,0 +1,123 @@
+.vc-voice-slot-indicator {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    flex: none;
+    margin-left: 4px;
+}
+
+.vc-voice-slot-badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 16px;
+    height: 16px;
+    padding: 0 4px;
+    border-radius: 4px;
+    font-size: 11px;
+    font-weight: 700;
+    line-height: 1;
+    background: var(--background-modifier-accent);
+    color: var(--text-muted);
+    user-select: none;
+}
+
+.vc-voice-slot-badge-muted {
+    background: color-mix(in srgb, var(--status-danger) 20%, transparent);
+    color: var(--status-danger);
+}
+
+.vc-voice-slot-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--status-danger);
+    flex: none;
+}
+
+.vc-voice-slot-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--status-danger);
+    display: inline-block;
+}
+
+div[class*="list"][class*="collapsed"] .vc-voice-slot-indicator {
+    display: none;
+}
+
+.vc-voice-slot-overview {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 6px;
+    margin-bottom: 12px;
+}
+
+.vc-voice-slot-overview-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 6px;
+    padding: 6px 8px;
+    border-radius: 6px;
+    background: var(--background-secondary);
+    border: 1px solid var(--background-modifier-accent);
+    font-size: 12px;
+}
+
+.vc-voice-slot-overview-label {
+    color: var(--text-normal);
+    font-weight: 600;
+}
+
+.vc-voice-slot-overview-key {
+    color: var(--text-muted);
+    font-family: var(--font-code);
+    font-size: 11px;
+}
+
+.vc-voice-slot-actions {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.vc-voice-slot-modal-hint {
+    color: var(--text-muted);
+    font-size: 13px;
+    margin-bottom: 12px;
+}
+
+.vc-voice-slot-modal-list {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.vc-voice-slot-modal-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 8px 10px;
+    border-radius: 6px;
+    background: var(--background-secondary);
+    border: 1px solid var(--background-modifier-accent);
+}
+
+.vc-voice-slot-modal-label {
+    color: var(--text-normal);
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.vc-voice-slot-modal-controls {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.vc-voice-slot-modal-record {
+    min-width: 170px;
+}
